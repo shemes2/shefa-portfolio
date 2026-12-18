@@ -807,3 +807,81 @@ h3 {
     padding-inline: 0.9rem;
   }
 }
+
+/* FINAL HERO AND PROFILE FIX */
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 3rem;
+  min-height: calc(100vh - 4.25rem);
+  padding: 4rem 0;
+}
+
+.hero h1 {
+  font-size: clamp(3.5rem, 7vw, 7rem);
+  line-height: 1;
+}
+
+.hero-copy {
+  min-width: 0;
+}
+
+.orbital-visual {
+  position: relative;
+  width: min(30rem, 100%);
+  aspect-ratio: 1;
+  justify-self: center;
+  margin: 0;
+  order: 0;
+}
+
+.hero-profile {
+  position: absolute;
+  top: 8%;
+  left: 22%;
+  width: 56%;
+  height: 72%;
+  z-index: 5;
+
+  object-fit: cover !important;
+  object-position: center 85% !important;
+
+  border: 7px solid rgba(255, 247, 255, 0.65) !important;
+  border-radius: 0 0 46% 46%;
+
+  box-shadow:
+    0 28px 70px rgba(64, 37, 139, 0.3),
+    0 0 0 16px rgba(255, 247, 255, 0.1);
+}
+
+.ring {
+  z-index: 3;
+}
+
+.satellite {
+  z-index: 6;
+}
+
+/* Mobile layout */
+
+@media (max-width: 767px) {
+  .hero {
+    grid-template-columns: 1fr;
+    min-height: auto;
+    gap: 2rem;
+    padding: 3rem 0;
+  }
+
+  .orbital-visual {
+    order: -1;
+    width: min(22rem, 85vw);
+    margin: 0 auto;
+  }
+
+  .hero h1 {
+    font-size: clamp(3rem, 12vw, 5rem);
+  }
+}
+
