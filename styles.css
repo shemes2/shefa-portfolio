@@ -175,13 +175,20 @@ main {
   padding: clamp(4.8rem, 10vw, 8rem) 0;
 }
 
-.hero {
-  min-height: calc(100vh - 4.25rem);
-  display: grid;
-  grid-template-columns: minmax(0, 1.02fr) minmax(18rem, 0.76fr);
-  align-items: center;
-  gap: clamp(2rem, 6vw, 6rem);
-  padding-top: 3rem;
+.hero-profile {
+  position: absolute;
+  top: 12%;
+  left: 24%;
+  z-index: 2;
+  width: 52%;
+  height: 52%;
+  border: 7px solid rgba(255, 247, 255, 0.5);
+  border-radius: 0 0 46% 46%;
+  object-fit: cover;
+  object-position: center bottom;
+  box-shadow:
+    0 28px 70px rgba(64, 37, 139, 0.3),
+    0 0 0 16px rgba(255, 247, 255, 0.1);
 }
 
 .eyebrow {
