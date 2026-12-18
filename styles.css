@@ -807,9 +807,3 @@ h3 {
     padding-inline: 0.9rem;
   }
 }
-
-.hero-profile {
-  object-fit: contain !important;
-  object-position: center !important;
-  border: 5px solid red !important;
-}
